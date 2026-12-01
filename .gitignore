@@ -14,6 +14,13 @@
 .externalNativeBuild
 .cxx
 local.properties
-.env
-debug.keystore
 *-debug.log
+
+# Claves privadas de publicación
+my-upload-key.jks
+*.jks
+*.keystore
+debug.keystore
+
+# Variables y secretos
+.env
